@@ -1022,3 +1022,30 @@ This project is for educational and personal research purposes. See individual A
 <p align="center">
   <sub>Built with ☕ and too many API calls</sub>
 </p>
+
+---
+
+## Nota interna: posibles mejoras
+
+Este fork local se usará como base para pruebas y mejoras propias antes de subirlo a nuestro repositorio Git. La idea es mantener el proyecto original como referencia y trabajar los cambios en una copia controlada.
+
+Áreas que podemos mejorar:
+
+- Instalación y despliegue: documentar una guía propia para Windows, WSL2, Kali Linux y Docker Compose.
+- Configuración: preparar un `.env.example` adaptado a nuestras APIs y separar claramente claves obligatorias y opcionales.
+- Seguridad: revisar CORS, gestión de secretos, logs, límites de peticiones y exposición de servicios.
+- Autenticación: agregar usuarios, roles, permisos y auditoría de acciones si se usa en equipo.
+- Fuentes OSINT: evaluar integraciones adicionales como Shodan, Censys, VirusTotal, AbuseIPDB, GreyNoise u otras APIs autorizadas.
+- Persistencia: guardar búsquedas, resultados, evidencias, históricos y snapshots para poder comparar cambios.
+- Reportes: exportar resultados a PDF, CSV o JSON con plantillas técnicas y ejecutivas.
+- Interfaz: mejorar filtros, paneles, búsqueda por objetivo, visualización en mapa y experiencia móvil.
+- Automatización: crear jobs programados, alertas y notificaciones para búsquedas recurrentes.
+- Calidad: agregar pruebas, revisar errores del frontend/backend y documentar el flujo de desarrollo.
+
+Uso recomendado:
+
+- Desarrollo local: Windows con WSL2 Ubuntu o Kali Linux nativo si Docker funciona correctamente.
+- Pruebas rápidas: Docker Compose.
+- Trabajo en equipo: subir este fork a un repositorio propio y dejar el repositorio original como `upstream`.
+
+Nota legal: cualquier mejora o uso debe limitarse a fuentes públicas, autorizadas y respetando los términos de cada proveedor de datos.
